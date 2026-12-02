@@ -70,7 +70,7 @@ Standardized templates for creating consistent, high-quality technical documenta
 - Common icons:
   - `:lucide-list-check:` - Essential/basics
   - `:lucide-bolt:` - Common patterns/quick
-  - `:lucide-fire:` - Pro tips/advanced
+  - `:material-fire:` - Pro tips/advanced
   - `:lucide-book:` - Documentation
   - `:lucide-wrench:` - Tools/utilities
   - `:lucide-github:` - GitHub links

@@ -49,7 +49,7 @@ Monsters from every corner of myth, folklore, and fiction. Greek nightmares, Bas
 
 ---
 
-## :lucide-question: What Counts as a Monster?
+## :lucide-circle-help: What Counts as a Monster?
 
 A monster is anything that makes the world feel bigger, darker, and less safe than you thought. The Greek *teras* gave us "teratology" — the study of monsters as signs and portents. Across cultures, monsters mark the boundaries: the edge of the map, the bottom of the sea, the threshold of death. They are the questions we cannot answer wearing a face we cannot ignore.
 
