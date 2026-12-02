@@ -8,7 +8,7 @@ description: Polyglot tool-version manager — one Rust binary replacing nvm, py
 Every language ecosystem invented its own version manager, so you ended up juggling nvm, pyenv, rbenv, and tfenv like a circus act. mise (formerly rtx) fires them all: one Rust binary that pins any tool version per project or globally, reads a single committed config, and throws in a task runner for free. Install it once, stop thinking about which toolchain is active ever again.
 
 !!! tip "2026 Update"
-    mise ships calendar-versioned releases (2026.x.x) and has become the pragmatic default on Linux boxes. Its backend registry covers hundreds of tools — including everything in the DevSecOps section — through native, aqua, cargo, npm, pipx, and asdf-compatible sources.
+    mise ships calendar-versioned releases (2026.x.x) and has become the pragmatic default on Linux boxes. Its backend registry covers hundreds of tools — including the Terraform toolchain and the linters the Terraform page covers — through native, aqua, cargo, npm, pipx, and asdf-compatible sources.
 
 ---
 
@@ -103,13 +103,13 @@ Every language ecosystem invented its own version manager, so you ended up juggl
 
 **Related:**
 
-- :lucide-wrench: [Terraform](https://cosckoya.github.io/devsecops/terraform.tool/)
-- :lucide-wrench: [tflint](https://cosckoya.github.io/devsecops/tflint.tool/)
-- :lucide-wrench: [checkov](https://cosckoya.github.io/devsecops/checkov.tool/)
-- :lucide-wrench: [terraform-docs](https://cosckoya.github.io/devsecops/terraform-docs.tool/)
+- :lucide-wrench: [Terraform](../devsecops/terraform.tool/) — the toolchain `mise` is best at pinning
+- :lucide-wrench: [tflint](../devsecops/terraform.tool/#tflint) — pinned alongside Terraform in the same `.mise.toml`
+- :lucide-wrench: [checkov](../devsecops/terraform.tool/#checkov) — policy scanning for the same repositories
+- :lucide-wrench: [terraform-docs](../devsecops/terraform.tool/#terraform-docs) — docs generation from the modules you pin
 
 ---
 
-**Last Updated:** 2026-08-22 | **Vibe Check:** :lucide-globe: **Single Point of Truth** - One manager, one config file, zero version drift between machines.
+**Last Updated:** 2026-12-03 | **Vibe Check:** :lucide-globe: **Single Point of Truth** - One manager, one config file, zero version drift between machines.
 
-**Tags:** tools, linux, version-manager
+**Tags:** tool, linux, version-manager
