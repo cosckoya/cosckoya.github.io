@@ -134,5 +134,3 @@ The Fomorians are the hostile, misshapen race of Irish legend — one-armed, one
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-moon: **Fated** - Norse and Celtic monsters are warnings from the edge of the world, and they are always right.
-
-**Tags:** bestiary, mythology, norse, celtic, monsters

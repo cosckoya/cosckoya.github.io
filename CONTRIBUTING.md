@@ -32,12 +32,16 @@ cp docs/templates/page.template.md docs/<section>/<name>.<ext>.md
 
 Each page has these required sections:
 
-- **YAML frontmatter** — `title`, `description`, `tags: []` (array format)
+- **YAML frontmatter** — `title`, `description`
 - **Intro** — 2-3 cynical, practical sentences
 - **Quick Hits** — 3 tabs: Essential / Common Patterns / Pro Tips & Gotchas
 - **Optional sections** — Installation, Configuration, Architecture (as needed)
 - **Reference** — Links to docs, GitHub, related content
-- **Footer** — `Last Updated` + `Vibe Check` + `Tags`
+- **Footer** — `Last Updated` + `Vibe Check`
+
+Tags were removed on 2026-12-03 and are tracked in
+[issue #127](https://github.com/cosckoya/cosckoya.github.io/issues/127); do not
+add tag footers or frontmatter `tags:` until that lands.
 
 ### 4. Add to navigation
 

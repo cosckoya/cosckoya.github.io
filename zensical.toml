@@ -128,19 +128,6 @@ bug = "lucide/bug"
 example = "lucide/flask-conical"
 quote = "lucide/text-quote"
 
-[theme.icon.tag]
-default = "lucide/hash"
-cloud = "lucide/cloud"
-container = "lucide/container"
-tool = "lucide/wrench"
-language = "lucide/code-2"
-
-[extra.tags]
-cloud = "cloud"
-container = "container"
-tool = "tool"
-language = "language"
-
 [[extra.social]]
 name = "GitHub"
 icon = "simple/github"
