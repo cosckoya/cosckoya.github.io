@@ -1,10 +1,6 @@
 ---
 title: {{TITLE}}
 description: {{DESCRIPTION}}
-tags:
-  - {{TAG_1}}
-  - {{TAG_2}}
-  - {{TAG_3}}
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════
@@ -14,10 +10,6 @@ tags:
 ---
 title: Amazon Web Services (AWS)
 description: AWS reference — cloud platform running half the internet
-tags:
-  - aws
-  - cloud
-  - infrastructure
 ---
 
 -->
@@ -76,7 +68,7 @@ Cloud platform that runs half the internet. 200+ services (you'll use maybe 10).
 
     {{TAB_2_EXPLANATION}}
 
-=== ":lucide-fire: Pro Tips & Gotchas"
+=== ":material-fire: Pro Tips & Gotchas"
 
     **Tips:**
 
@@ -137,7 +129,7 @@ Cloud platform that runs half the internet. 200+ services (you'll use maybe 10).
     - Private subnets reduce attack surface
     - S3 with private ACL prevents accidental public exposure
 
-=== ":lucide-fire: Pro Tips & Gotchas"
+=== ":material-fire: Pro Tips & Gotchas"
 
     **Tips:**
     - Use `aws s3 cp --recursive` for bulk operations
@@ -179,7 +171,7 @@ Cloud platform that runs half the internet. 200+ services (you'll use maybe 10).
     - `make venv` + `make deps` is idempotent (safe to rerun)
     - CI and local dev use the same path (uv + Python 3.14)
 
-=== ":lucide-fire: Pro Tips & Gotchas"
+=== ":material-fire: Pro Tips & Gotchas"
 
     **Tips:**
     - Use `make validate` before every commit
@@ -292,7 +284,7 @@ Reusable content macros via `zensical.extensions.macros`. Define snippets once, 
 
 **Related:**
 
-- :lucide-fire: __{{RELATED_1}}__
+- :material-fire: __{{RELATED_1}}__
 - :lucide-wrench: __{{RELATED_2}}__
 
 ---
@@ -312,7 +304,7 @@ Reusable content macros via `zensical.extensions.macros`. Define snippets once, 
 
 **Related:**
 
-- :lucide-fire: __Cloud Security Best Practices__
+- :material-fire: __Cloud Security Best Practices__
 - :lucide-wrench: __Terraform AWS Provider__
 
 ---
@@ -325,8 +317,6 @@ Reusable content macros via `zensical.extensions.macros`. Define snippets once, 
 
 **Last Updated:** {{LAST_UPDATED}} | **Vibe Check:** {{VIBE_CHECK_ICON}} **{{VIBE_CHECK_TITLE}}** - {{VIBE_CHECK_DESC}}
 
-**Tags:** {{TAG_1}}, {{TAG_2}}, {{TAG_3}}
-
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════
@@ -334,7 +324,5 @@ Reusable content macros via `zensical.extensions.macros`. Define snippets once, 
      ═══════════════════════════════════════════════════════════════════════
 
 **Last Updated:** 2026-07-08 | **Vibe Check:** :lucide-globe: **Industry Standard** - AWS is the default cloud for most production workloads.
-
-**Tags:** aws, cloud, infrastructure
 
 -->

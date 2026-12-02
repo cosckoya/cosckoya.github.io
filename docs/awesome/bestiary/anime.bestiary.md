@@ -125,5 +125,3 @@ The Chimera Ants are a species that eats other creatures and incorporates their 
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-sparkles: **Inherited** - Anime took the yokai's mask and gave it a modern face: trauma, ambition, and fear with great animation.
-
-**Tags:** bestiary, anime, manga, monsters, pop-culture

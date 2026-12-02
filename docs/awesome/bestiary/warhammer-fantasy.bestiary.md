@@ -77,5 +77,3 @@ Both armies win by numbers, terrain, and chaos. Skaven rely on warpstone and swa
 ---
 
 **Last Updated:** 2026-11-05 | **Vibe Check:** :lucide-globe: **Swarm & Scurry** - chaos in numbers.
-
-**Tags:** warhammer, fantasy, skaven, goblins, bestiary
