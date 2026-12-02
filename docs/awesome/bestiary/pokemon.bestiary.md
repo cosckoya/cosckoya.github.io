@@ -157,5 +157,3 @@ Lucario is the aura Pokemon: a jackal-like fighter that can read the aura — th
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :material-pokeball: **Collected** - A thousand species, and the Pokedex is still the greatest bestiary ever built.
-
-**Tags:** bestiary, pokemon, monsters, gaming

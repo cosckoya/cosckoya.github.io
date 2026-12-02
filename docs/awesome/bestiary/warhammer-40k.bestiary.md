@@ -57,5 +57,3 @@ Black Legion is a toolbox army: mix marks, units, and daemon engines. Keep Abadd
 ---
 
 **Last Updated:** 2026-11-05 | **Vibe Check:** :lucide-globe: **Long War** - traitors united in black and gold.
-
-**Tags:** warhammer40k, black-legion, chaos, bestiary

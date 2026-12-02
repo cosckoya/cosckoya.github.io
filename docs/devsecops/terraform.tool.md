@@ -471,5 +471,3 @@ Choosing between them:
 ---
 
 **Last Updated:** 2026-08-22 | **Vibe Check:** :lucide-globe: **Industry Standard** - still the default IaC choice; just mind the license and the EOL window.
-
-**Tags:** iac, devsecops, terraform

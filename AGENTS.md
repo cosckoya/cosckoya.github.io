@@ -46,15 +46,15 @@ make health                       # Run health check script (placeholders, orpha
 ├── Makefile                  # Targets: serve, build, validate, clean, lint, health
 ├── .yamllint.yml             # yamllint config
 ├── scripts/
-│   └── health.py             # Documentation health check (orphans, placeholders, Vibe Checks)
+│   └── health.py             # Health check (orphans, placeholders, Vibe Checks, dead links)
 ├── templates/
 │   ├── page.template.md      # Active template — use for all new pages
 │   └── README.md             # Template documentation and placeholder reference
 └── docs/
     ├── index.md              # Home page
-    ├── tools/                # mise (polyglot tool-version manager)
-    ├── api/                  # python-api, spectral (API tooling)
-    ├── devsecops/            # Terraform (IaC): core, tflint, checkov, terraform-docs
+    ├── tools/                # Toolbox: index + mise, nuclei, github (CLI tools)
+    ├── api/                  # spectral only — no section landing page
+    ├── devsecops/            # terraform.tool.md — core plus tflint, checkov, terraform-docs sections
     ├── awesome/              # Curated lists (sword-and-sorcery, bestiary/)
     └── resources/            # CSS and images
 ```
@@ -63,8 +63,8 @@ make health                       # Run health check script (placeholders, orpha
 
 ## Navigation Architecture
 
-- **System:** Explicit `nav = [...]` in `zensical.toml` (47 lines, 25 pages, 4 top-level sections)
-- **No `index.md` per section** — all navigation managed in `zensical.toml`
+- **System:** Explicit `nav = [...]` in `zensical.toml` (33 lines, 25 pages including home, 3 top-level sections)
+- **Landing pages:** only where a section nests — `docs/tools/index.md` and `docs/awesome/bestiary/index.md`; home is `docs/index.md`
 - **Structure:** 3-level hierarchy max, expandable sections
 
 **When adding new pages:**
@@ -146,8 +146,6 @@ Intro paragraph (2-3 cynical, practical sentences)
 ---
 
 **Last Updated:** YYYY-MM-DD | **Vibe Check:** :lucide-globe: **Label** - One-sentence assessment.
-
-**Tags:** tag1, tag2, tag3
 ```
 
 ### Tone
@@ -162,7 +160,11 @@ Intro paragraph (2-3 cynical, practical sentences)
 Every content page MUST end with:
 1. **Vibe Check** — `**Vibe Check:** :lucide-globe: **Label** - Description.`
 2. **Last Updated** — ISO date: `**Last Updated:** YYYY-MM-DD`
-3. **Tags** — At bottom of page, NOT in frontmatter: `**Tags:** tag1, tag2`
+
+Tags were removed on 2026-12-03: the footer lines were plain text that the
+theme never rendered, and the vocabulary was never defined. Do not add
+`**Tags:**` footers or frontmatter `tags:` until [issue #127](https://github.com/cosckoya/cosckoya.github.io/issues/127)
+settles the canonical list.
 
 ---
 
@@ -213,8 +215,10 @@ Checks for:
 - **Orphaned files** — `.md` files in `docs/` not referenced in `nav:` in `zensical.toml`
 - **Placeholder leaks** — `{{PLACEHOLDER}}` still present in content (outside code blocks)
 - **Vibe Check compliance** — every content page has a Vibe Check footer
+- **Dead internal links** — `https://cosckoya.github.io/...` URLs that resolve to no page
+- **Dead relative links** — directory-style (`page.tool/`) and asset links, which Zensical's link validation skips
 
-Note: `index.md`, `showcase.md`, and `robots.txt` are ignored; `templates/` is excluded. Tag presence and missing-page checks are not implemented.
+Note: `index.md`, `showcase.md`, and `robots.txt` are ignored; `templates/` is excluded. Tag validation is pending the vocabulary decision in [issue #127](https://github.com/cosckoya/cosckoya.github.io/issues/127); missing-page checks are not implemented.
 
 ---
 
@@ -250,7 +254,7 @@ Workflow: `.github/workflows/gh-pages.yml`
 | **MkDocs-isms cleaned** | All MkDocs-specific references removed from zensical.toml, index.md, AGENTS.md |
 | **Disco search** | Enabled Zensical's built-in Disco search (no external search plugin) |
 | **Link validation** | Enabled `invalid_links` + `invalid_link_anchors` |
-| **Tags with icons** | 5 tag icons defined in `[theme.icon.tag]` |
+| **Tags with icons** | 5 tag icons defined in `[theme.icon.tag]` — removed 2026-12-03 ([#127](https://github.com/cosckoya/cosckoya.github.io/issues/127)) |
 | **GLightbox** | Image lightbox via `zensical.extensions.glightbox` |
 | **Macros** | Template macros via `zensical.extensions.macros` |
 
@@ -260,6 +264,8 @@ Workflow: `.github/workflows/gh-pages.yml`
 
 | Date | Change |
 |------|--------|
+| 2026-12-03 | **Tags removed site-wide**: the `**Tags:**` footers were plain text the theme never rendered, and the vocabulary was never defined. `[theme.icon.tag]`, `[extra.tags]`, template placeholders and the footer rule dropped with them; canonical vocabulary tracked in [#127](https://github.com/cosckoya/cosckoya.github.io/issues/127) |
+| 2026-12-03 | **Toolbox cleanup**: landing rebuilt with all four tools, absolute internal links replaced by validated relative ones, Nuclei flags corrected (`-jsonl`, Interactsh default), GitHub page extended to Actions/rulesets, dead `python-api` reference removed; `scripts/health.py` now fails on dead internal and relative links |
 | 2026-08-22 | New **DevSecOps** section: `index.md` landing + Terraform core page (incl. OpenTofu comparison), tflint, checkov, terraform-docs — nested nav under `DevSecOps > Terraform`; new `iac` tag registered |
 | 2026-08-22 | New **Tools** section (first in nav) starting with **mise**; DevSecOps flattened to single `Terraform (IaC)` group (no subcategories); all install instructions standardized on mise/Linux-only |
 

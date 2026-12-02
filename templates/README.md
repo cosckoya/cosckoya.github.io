@@ -45,7 +45,6 @@ Standardized templates for creating consistent, high-quality technical documenta
 | `{{VIBE_CHECK_ICON}}` | Yes | Lucide icon for vibe | `:lucide-globe:` |
 | `{{VIBE_CHECK_TITLE}}` | Yes | Short vibe label | `Mainstream`, `Industry Standard`, `Essential` |
 | `{{VIBE_CHECK_DESC}}` | Yes | Vibe explanation (1 sentence) | `AWS is the default cloud for most production workloads.` |
-| `{{TAG_1}}`, `{{TAG_2}}`, `{{TAG_3}}` | Yes | Lowercase search tags | `aws`, `cloud`, `infrastructure` |
 
 ## Best Practices
 
@@ -70,7 +69,7 @@ Standardized templates for creating consistent, high-quality technical documenta
 - Common icons:
   - `:lucide-list-check:` - Essential/basics
   - `:lucide-bolt:` - Common patterns/quick
-  - `:lucide-fire:` - Pro tips/advanced
+  - `:material-fire:` - Pro tips/advanced
   - `:lucide-book:` - Documentation
   - `:lucide-wrench:` - Tools/utilities
   - `:lucide-github:` - GitHub links
@@ -92,10 +91,9 @@ Standardized templates for creating consistent, high-quality technical documenta
 - Security: `{name}.1337.md` (e.g., `offensive-security.1337.md`)
 
 **Tags:**
-- Use lowercase
-- Hyphenate multi-word tags
-- Include category tags (cloud, tools, security, etc.)
-- Add technology-specific tags
+- Removed on 2026-12-03 pending a canonical vocabulary — see
+  [issue #127](https://github.com/cosckoya/cosckoya.github.io/issues/127).
+  Do not add `**Tags:**` footers or frontmatter `tags:` until it is settled.
 
 ## Usage
 
@@ -118,7 +116,6 @@ Before publishing docs created from templates:
 - [ ] Code blocks have language specified
 - [ ] "Real talk" bullets are practical and honest
 - [ ] Reference links are valid
-- [ ] Tags include at least category tag
 - [ ] Last updated date is current
 - [ ] File follows naming convention
 - [ ] Added to `nav:` in `zensical.toml`

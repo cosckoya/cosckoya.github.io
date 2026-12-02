@@ -137,5 +137,3 @@ The Bride is the female creature made to be the Monster's companion — she exis
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :material-movie-open: **Franchised** - Horror cinema turned the monster into a brand, and we keep buying tickets.
-
-**Tags:** bestiary, cinema, horror, slasher, monsters

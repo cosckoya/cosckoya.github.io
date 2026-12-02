@@ -87,10 +87,9 @@ Stoplight Spectral is the linter for API contracts. It reads your OpenAPI (or As
 
 **Related:**
 
-- :simple-fastapi: [Python API Development](https://cosckoya.github.io/api/python-api.tool/) — FastAPI generates specs worth linting
+- :lucide-wrench: [Toolbox](../tools/) — the rest of the CLI stack
+- :lucide-wrench: [GitHub CLI](../tools/github.tool/) — where a ruleset-enforced PR flow lives
 
 ---
 
-**Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-shield-check: **Essential Guardrail** - Spectral is the standard tool for catching API contract problems before they ship.
-
-**Tags:** api, security, openapi
+**Last Updated:** 2026-12-03 | **Vibe Check:** :lucide-shield-check: **Essential Guardrail** - Spectral is the standard tool for catching API contract problems before they ship.
