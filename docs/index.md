@@ -23,7 +23,7 @@ This is my digital junk drawer — except organized, searchable, and full of thi
 | :lucide-wrench: **Toolbox** | General-purpose CLI tools — `mise`, Nuclei, GitHub, Spectral |
 | :lucide-layers: **Terraform** | Infrastructure-as-code and its guardrails — Terraform, tflint, checkov, terraform-docs |
 | :lucide-swords: **Awesome** | Sword & Sorcery reading lists, fantasy lore, tabletop RPGs, Warhammer, MTG |
-| :lucide-skull: **Bestiary** | Ten categorized creature references — from Greek myth to Digimon evolution lines |
+| :lucide-skull: **Bestiary** | Sixteen categorized creature references — from Greek myth to Digimon evolution lines |
 
 Use the sidebar to navigate, or hit ++s++ to search like you actually know what you're doing.
 
