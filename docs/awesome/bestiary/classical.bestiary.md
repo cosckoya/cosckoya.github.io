@@ -152,5 +152,3 @@ The last and greatest threat to Olympus: a monstrous giant with a hundred serpen
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-eye: **Foundational** - Greek mythology is the archetype library every later bestiary borrows from.
-
-**Tags:** bestiary, mythology, greek, monsters

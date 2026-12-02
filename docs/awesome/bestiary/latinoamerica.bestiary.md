@@ -149,5 +149,3 @@ The Indigenous peoples of Venezuela — the Wayuu, Carib, Warao, and others — 
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :material-map: **Three-Layered** - Indigenous, African, and Spanish blood run through every Latin American monster, and the region keeps making new ones.
-
-**Tags:** bestiary, mythology, latin-america, mexico, venezuela, monsters

@@ -110,5 +110,3 @@ Where the code lives. Repos, pull requests, Actions, security features, and the 
 ---
 
 **Last Updated:** 2026-12-03 | **Vibe Check:** :lucide-globe: **Default Home** - the platform everything else orbits.
-
-**Tags:** github, platform, tool

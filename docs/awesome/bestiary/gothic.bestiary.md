@@ -128,5 +128,3 @@ Dr. Jekyll creates a potion that separates his respectable self from his repress
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-ghost: **Canonical** - Gothic horror defined the modern monster, and every horror story since is a remix.
-
-**Tags:** bestiary, gothic, horror, monsters

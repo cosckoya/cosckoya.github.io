@@ -49,5 +49,3 @@ Black converts death into advantage. Reanimation, sacrifice, and recursion are t
 ---
 
 **Last Updated:** 2026-11-05 | **Vibe Check:** :lucide-globe: **Power at Any Cost** - death is just a resource.
-
-**Tags:** mtg, black, bestiary

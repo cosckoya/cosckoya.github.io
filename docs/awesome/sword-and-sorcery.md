@@ -539,5 +539,3 @@ Many fantasy classics are entering public domain (Conan stories pre-1928, early 
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-swords: Steel and sorcery from ancient epics to modern grimdark. Public domain gold, passionate communities, OSR renaissance. Roll for initiative.
-
-**Tags:** fantasy, sword-and-sorcery, dungeons-and-dragons, warhammer, tolkien, martin, rothfuss, pratchett, drizzt, conan, elric, magic-the-gathering, elder-scrolls, pathfinder, tabletop-rpg, osr, grimdark, epic-fantasy

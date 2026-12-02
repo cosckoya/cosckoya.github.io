@@ -77,5 +77,3 @@ A monster is anything that makes the world feel bigger, darker, and less safe th
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-skull: **Monster Manual** - A field guide to the creatures that haunt humanity, from Hesiod to Hollywood.
-
-**Tags:** bestiary, monsters, mythology, horror

@@ -93,5 +93,3 @@ Stoplight Spectral is the linter for API contracts. It reads your OpenAPI (or As
 ---
 
 **Last Updated:** 2026-12-03 | **Vibe Check:** :lucide-shield-check: **Essential Guardrail** - Spectral is the standard tool for catching API contract problems before they ship.
-
-**Tags:** api, security, openapi, tool

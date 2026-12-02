@@ -140,5 +140,3 @@ The D&D vampire is the gothic vampire fully systematized: it can charm, turn int
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :simple-dungeonsanddragons: **Systematized** - D&D turned the monster into a stat block, and the stat block into a legend.
-
-**Tags:** bestiary, dnd, dungeons-and-dragons, rpg, monsters

@@ -113,5 +113,3 @@ The Elder Things (or Old Ones) are the star-faring race that created the Shoggot
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :material-alien: **Insignificant** - The Mythos is not about monsters; it is about how small you are.
-
-**Tags:** bestiary, lovecraft, cthulhu, cosmic-horror, monsters

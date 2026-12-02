@@ -113,5 +113,3 @@ The Replicants of *Blade Runner* are genetically engineered beings used as slave
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :material-robot: **Modern** - Atomic-age monsters turned anxiety into spectacle, and we can't stop watching.
-
-**Tags:** bestiary, scifi, monsters, cinema

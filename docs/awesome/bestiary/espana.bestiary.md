@@ -272,5 +272,3 @@ Tibicenas are demon dogs of Guanche mythology — fierce black dogs with burning
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-castle: **Regional** - Spain's monsters are a mosaic of regional fears, from the Galician dead to the Basque forest lords and the Canarian volcano gods.
-
-**Tags:** bestiary, mythology, spain, iberian, basque, monsters

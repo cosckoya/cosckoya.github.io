@@ -33,5 +33,3 @@ Four command-line tools that earn their disk space: `mise` to pin every toolchai
 ---
 
 **Last Updated:** 2026-12-03 | **Vibe Check:** :lucide-globe: **Toolbox** - four binaries, no dashboards, no licenses to renew.
-
-**Tags:** tool, cli

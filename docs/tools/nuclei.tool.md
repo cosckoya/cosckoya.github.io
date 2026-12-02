@@ -113,5 +113,3 @@ Template-based vulnerability scanner. Point it at a target you are authorized to
 ---
 
 **Last Updated:** 2026-12-03 | **Vibe Check:** :lucide-globe: **Template Hunter** - fast scans, noisy if unfiltered.
-
-**Tags:** security, tool, scanner

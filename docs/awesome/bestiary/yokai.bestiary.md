@@ -137,5 +137,3 @@ Kuchisake-onna is a modern urban legend: a woman wearing a surgical mask who ask
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :lucide-sparkles: **Crowded** - Japan's night parade has room for everything from river imps to surgical-mask ghosts.
-
-**Tags:** bestiary, yokai, japan, mythology, monsters

@@ -117,5 +117,3 @@ Machinedramon is the ultimate machine Digimon — a city-destroying dragon of me
 ---
 
 **Last Updated:** 2026-08-20 | **Vibe Check:** :material-robot: **Evolving** - Digimon made evolution the story: the line is the monster, and the bond is the power.
-
-**Tags:** bestiary, digimon, monsters, gaming

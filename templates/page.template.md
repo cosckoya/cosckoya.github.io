@@ -1,10 +1,6 @@
 ---
 title: {{TITLE}}
 description: {{DESCRIPTION}}
-tags:
-  - {{TAG_1}}
-  - {{TAG_2}}
-  - {{TAG_3}}
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════
@@ -14,10 +10,6 @@ tags:
 ---
 title: Amazon Web Services (AWS)
 description: AWS reference — cloud platform running half the internet
-tags:
-  - aws
-  - cloud
-  - infrastructure
 ---
 
 -->
@@ -325,8 +317,6 @@ Reusable content macros via `zensical.extensions.macros`. Define snippets once, 
 
 **Last Updated:** {{LAST_UPDATED}} | **Vibe Check:** {{VIBE_CHECK_ICON}} **{{VIBE_CHECK_TITLE}}** - {{VIBE_CHECK_DESC}}
 
-**Tags:** {{TAG_1}}, {{TAG_2}}, {{TAG_3}}
-
 ---
 
 <!-- ═══════════════════════════════════════════════════════════════════════
@@ -334,7 +324,5 @@ Reusable content macros via `zensical.extensions.macros`. Define snippets once, 
      ═══════════════════════════════════════════════════════════════════════
 
 **Last Updated:** 2026-07-08 | **Vibe Check:** :lucide-globe: **Industry Standard** - AWS is the default cloud for most production workloads.
-
-**Tags:** aws, cloud, infrastructure
 
 -->
