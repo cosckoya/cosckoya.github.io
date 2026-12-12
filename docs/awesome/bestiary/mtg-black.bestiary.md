@@ -1,5 +1,5 @@
 ---
-title: Magic: The Gathering — Black Bestiary
+title: "Magic: The Gathering — Black Bestiary"
 description: black mana creatures, necromancers, and the philosophy of power at any cost
 ---
 
