@@ -5,7 +5,7 @@ Guide for humans adding or editing documentation on this site.
 ## Quick Start
 
 ```bash
-git checkout develop
+git checkout main
 make serve    # Live preview at localhost:8000
 ```
 
@@ -110,7 +110,7 @@ git commit -m "feat: add <topic> reference page"
 git push origin feat/my-new-page
 ```
 
-Then open a PR against `develop` using conventional commits: `feat:`, `fix:`, `docs:`, `refactor:`, `chore:`.
+Then open a PR against `main` using conventional commits: `feat:`, `fix:`, `docs:`, `refactor:`, `chore:`.
 
 ## Questions?
 

@@ -224,20 +224,28 @@ Note: `index.md`, `showcase.md`, and `robots.txt` are ignored; `templates/` is e
 
 ## CI/CD Pipeline
 
-Workflow: `.github/workflows/gh-pages.yml`
+Workflows in `.github/workflows/`:
 
-- **Trigger:** Push to `main`, pull request to `main`, `workflow_dispatch`
-- **Jobs:**
+- **`gh-pages.yml`** — triggers: push to `main`, pull request to `main`, `workflow_dispatch`
+- **`security.yml`** — CodeQL (Python) on push/PR, dependency review on PRs
+- **`automerge.yml`** — enables auto-merge (squash) on Dependabot PRs labelled `dependencies`
 
 ```
-1. lint: codespell docs/ (codespell==2.4.3)
-2. build: health check (python3 scripts/health.py), zensical build --clean --strict (zensical==0.0.56)
-3. upload Pages artifact
-4. deploy to GitHub Pages
+gh-pages.yml jobs:
+1. lint:  pip install -r requirements.txt, codespell docs/
+2. build: health check (python3 scripts/health.py), zensical build --clean --strict,
+          upload Pages artifact (push to main only)
+3. deploy: actions/deploy-pages (push to main only, environment github-pages)
 ```
 
+- **Single source of versions:** `requirements.txt`. Workflows install it and never pin
+  versions inline; a Dependabot bump there is what CI actually builds with.
+- **Actions are pinned to full commit SHAs** with a `# vX.Y.Z` comment so Dependabot can
+  still bump them. `sha_pinning_required` is enabled on the repository.
+- **Branch model:** `main` only. Direct pushes are allowed; deletion and force-push are
+  blocked by the `main-protection` ruleset, and PRs need the `lint` and `build` checks.
 - **Deployment URL:** https://cosckoya.github.io
-- **Page build time:** ~18s (lint: 12s, build: 4s, deploy: 8s)
+- **Page build time:** ~20s (lint: 12s, build: 4s, deploy: 8s)
 
 ---
 
@@ -264,6 +272,7 @@ Workflow: `.github/workflows/gh-pages.yml`
 
 | Date | Change |
 |------|--------|
+| 2026-12-12 | **CI repair**: workflows install `requirements.txt` instead of pinning `zensical==0.0.56` inline (they had drifted from the 0.1.3 already declared), pages actions pinned to commit SHAs, job timeouts, `automerge` guarded on `pull_request.user.login`, Dependabot retargeted to `main` after `develop` was removed; `mtg-black` frontmatter quoted so Zensical 0.1.3 can parse it |
 | 2026-12-03 | **Tags removed site-wide**: the `**Tags:**` footers were plain text the theme never rendered, and the vocabulary was never defined. `[theme.icon.tag]`, `[extra.tags]`, template placeholders and the footer rule dropped with them; canonical vocabulary tracked in [#127](https://github.com/cosckoya/cosckoya.github.io/issues/127) |
 | 2026-12-03 | **Toolbox cleanup**: landing rebuilt with all four tools, absolute internal links replaced by validated relative ones, Nuclei flags corrected (`-jsonl`, Interactsh default), GitHub page extended to Actions/rulesets, dead `python-api` reference removed; `scripts/health.py` now fails on dead internal and relative links |
 | 2026-08-22 | New **DevSecOps** section: `index.md` landing + Terraform core page (incl. OpenTofu comparison), tflint, checkov, terraform-docs — nested nav under `DevSecOps > Terraform`; new `iac` tag registered |
