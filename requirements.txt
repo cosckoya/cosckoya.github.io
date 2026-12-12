@@ -1,7 +1,8 @@
 # Zensical Documentation Site - Core Dependencies
-# Updated: 2026-08-20
-# Python 3.14 - managed via uv (see Makefile)
+# Updated: 2026-12-12
+# Python 3.14 - managed via uv locally (see Makefile); CI installs this same file
 # ALL dependencies pinned to exact versions for reproducible builds.
+# This file is the single source of truth: workflows must not pin versions inline.
 
 # Build engine
 zensical==0.1.3

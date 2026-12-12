@@ -1,20 +1,19 @@
-# Dependabot Configuration - 2026 Best Practices
-# Automated dependency updates with intelligent grouping
+# Dependabot Configuration
+# Versions are pinned in requirements.txt (the single source of truth) and in
+# the workflows as full commit SHAs with a `# vX.Y.Z` comment, which Dependabot
+# can still bump.
 
 version: 2
 updates:
-  # Python dependencies (from pyproject.toml)
+  # Python dependencies (requirements.txt; pyproject.toml has no dependencies)
   - package-ecosystem: "pip"
     directory: "/"
-    target-branch: "develop"
     schedule:
       interval: "weekly"
       day: "monday"
       time: "06:00"
       timezone: "Europe/Madrid"
     open-pull-requests-limit: 5
-    reviewers:
-      - "cosckoya"
     commit-message:
       prefix: "chore"
       include: "scope"
@@ -23,7 +22,6 @@ updates:
       - "python"
     # Group related updates to reduce PR noise
     groups:
-      # Development tools
       dev-tools:
         patterns:
           - "pre-commit"
@@ -35,21 +33,10 @@ updates:
         update-types:
           - "minor"
           - "patch"
-      # Transitive dependencies (not directly managed)
-      transitive-deps:
-        patterns:
-          - "wcwidth"
-          - "filelock"
-          - "identify"
-          - "mdit-py-plugins"
-        update-types:
-          - "minor"
-          - "patch"
 
-  # GitHub Actions
+  # GitHub Actions (SHA-pinned in the workflows)
   - package-ecosystem: "github-actions"
     directory: "/"
-    target-branch: "develop"
     schedule:
       interval: "monthly"
       day: "monday"
@@ -59,7 +46,6 @@ updates:
     labels:
       - "dependencies"
       - "github-actions"
-    # Group all GitHub Actions updates
     groups:
       github-actions:
         patterns:
