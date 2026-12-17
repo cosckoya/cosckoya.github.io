@@ -23,7 +23,7 @@ amount of fantasy lore on the side.
 
 </div>
 
-![Rorschach inkblot illustration](resources/img/rorschach.webp){ .home-hero__image }
+![Rorschach inkblot illustration](resources/img/rorschach.webp){ .home-hero__image width=1200 height=609 }
 
 </div>
 

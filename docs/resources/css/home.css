@@ -42,6 +42,7 @@
 
 .md-typeset .home-hero__image {
   width: 100%;
+  height: auto;
   border-radius: 0.6rem;
   box-shadow: 0 12px 32px color-mix(in srgb, var(--md-default-fg-color) 22%, transparent);
 }
