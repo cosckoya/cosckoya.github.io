@@ -19,7 +19,36 @@ dev_addr = "127.0.0.1:8000"
 # Explicit nav: every page is listed once, in the order it should be read.
 # Add a page by adding its path here — the build fails on dead targets.
 nav = [
-  { "Home" = "index.md" },
+  { "Toolbox" = [
+    "tools/index.md",
+    { "mise" = "tools/mise.tool.md" },
+    { "Nuclei" = "tools/nuclei.tool.md" },
+    { "GitHub" = "tools/github.tool.md" },
+    { "Spectral" = "api/spectral.tool.md" },
+  ]},
+  { "Terraform" = "devsecops/terraform.tool.md" },
+  { "Awesome" = [
+    { "Sword & Sorcery" = "awesome/sword-and-sorcery.md" },
+    { "Bestiary" = [
+      "awesome/bestiary/index.md",
+      { "Classical Mythology" = "awesome/bestiary/classical.bestiary.md" },
+      { "Norse & Celtic" = "awesome/bestiary/norse-celtic.bestiary.md" },
+      { "Spain & Iberian" = "awesome/bestiary/espana.bestiary.md" },
+      { "Latin America" = "awesome/bestiary/latinoamerica.bestiary.md" },
+      { "Yokai (Japan)" = "awesome/bestiary/yokai.bestiary.md" },
+      { "Gothic Horror" = "awesome/bestiary/gothic.bestiary.md" },
+      { "Lovecraftian" = "awesome/bestiary/lovecraftian.bestiary.md" },
+      { "Sci-Fi & Modern" = "awesome/bestiary/scifi-modern.bestiary.md" },
+      { "Horror Cinema" = "awesome/bestiary/cinema.bestiary.md" },
+      { "Anime & Manga" = "awesome/bestiary/anime.bestiary.md" },
+      { "Dungeons & Dragons" = "awesome/bestiary/dnd.bestiary.md" },
+      { "Pokemon" = "awesome/bestiary/pokemon.bestiary.md" },
+      { "Digimon" = "awesome/bestiary/digimon.bestiary.md" },
+      { "Magic: The Gathering (Black)" = "awesome/bestiary/mtg-black.bestiary.md" },
+      { "Warhammer Fantasy" = "awesome/bestiary/warhammer-fantasy.bestiary.md" },
+      { "Warhammer 40K" = "awesome/bestiary/warhammer-40k.bestiary.md" },
+    ]},
+  ]},
 ]
 
 extra_css = ["resources/css/images.css"]
@@ -179,6 +208,13 @@ trim = true
 # button (content.action.copy in the theme features above).
 [project.plugins.llmstxt]
 markdown_description = "Personal knowledge base by cosckoya: cloud-native architecture, DevSecOps, platform engineering and curated references."
-sections = { "Pages" = ["index.md"] }
+sections = { "Pages" = [
+  "index.md",
+  "tools/*.md",
+  "api/*.md",
+  "devsecops/*.md",
+  "awesome/*.md",
+  "awesome/bestiary/*.md",
+] }
 
 [project.plugins.glightbox]
