@@ -1,11 +1,9 @@
-# Dependabot Configuration
-# Versions are pinned in requirements.txt (the single source of truth) and in
-# the workflows as full commit SHAs with a `# vX.Y.Z` comment, which Dependabot
-# can still bump.
+# Dependabot keeps requirements.txt and the SHA-pinned actions current.
+# Versions are declared once: in requirements.txt and in the workflows as full
+# commit SHAs with a `# vX.Y.Z` comment, which Dependabot can still bump.
 
 version: 2
 updates:
-  # Python dependencies (requirements.txt; pyproject.toml has no dependencies)
   - package-ecosystem: "pip"
     directory: "/"
     schedule:
@@ -20,26 +18,18 @@ updates:
     labels:
       - "dependencies"
       - "python"
-    # Group related updates to reduce PR noise
     groups:
       dev-tools:
         patterns:
-          - "pre-commit"
-          - "ruff"
-          - "mdformat*"
-          - "codespell"
-          - "yamllint"
-          - "bandit*"
+          - "*"
         update-types:
           - "minor"
           - "patch"
 
-  # GitHub Actions (SHA-pinned in the workflows)
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "monthly"
-      day: "monday"
     open-pull-requests-limit: 3
     commit-message:
       prefix: "ci"
@@ -47,17 +37,6 @@ updates:
       - "dependencies"
       - "github-actions"
     groups:
-      # `init` and `analyze` must run the same CodeQL version: a PR that bumps
-      # one but not the other fails with "Loaded a configuration file for
-      # version X, but running version Y". Group them for every update type.
-      codeql-action:
-        patterns:
-          - "github/codeql-action*"
       github-actions:
         patterns:
           - "*"
-        exclude-patterns:
-          - "github/codeql-action*"
-        update-types:
-          - "minor"
-          - "patch"

@@ -1,17 +1,5 @@
-# Zensical Documentation Site - Core Dependencies
-# Updated: 2026-12-12
-# Python 3.14 - managed via uv locally (see Makefile); CI installs this same file
-# ALL dependencies pinned to exact versions for reproducible builds.
-# This file is the single source of truth: workflows must not pin versions inline.
+# Single source of versions: CI installs this file and never pins inline.
+# Python 3.14, managed with uv locally (see Makefile).
 
-# Build engine
-zensical==0.1.3
-
-# Development Tools (pinned exact)
+zensical==0.1.6
 codespell==2.4.3
-ruff==0.17.4
-bandit==1.9.4
-yamllint==1.38.0
-
-# Pre-commit (pinned exact)
-pre-commit==4.7.0

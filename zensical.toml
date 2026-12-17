@@ -1,120 +1,95 @@
+# Zensical configuration — https://zensical.org/docs/
+# One file, one [project] scope. Site metadata, navigation, theme, plugins and
+# validation all live here; docs/ holds content and nothing else.
+
+[project]
 site_name = "It's dangerous to go alone!"
 site_url = "https://cosckoya.github.io"
 site_description = "Cloud, DevSecOps, and platform engineering notes, plus fantasy lore and curated reference lists. By cosckoya."
 site_author = "cosckoya"
-copyright = "Copyright &copy; 2026 cosckoya <span lang=\"ru\">цосцкоыа</span>"
-
+copyright = "Copyright &copy; 2026 cosckoya"
 repo_url = "https://github.com/cosckoya/cosckoya.github.io"
-edit_uri = ""
+repo_name = "cosckoya/cosckoya.github.io"
+edit_uri = "edit/main/docs/"
 
 docs_dir = "docs"
 site_dir = "site"
 dev_addr = "127.0.0.1:8000"
 
+# Explicit nav: every page is listed once, in the order it should be read.
+# Add a page by adding its path here — the build fails on dead targets.
 nav = [
-  { "Toolbox" = [
-    "tools/index.md",
-    { "mise" = "tools/mise.tool.md" },
-    { "Nuclei" = "tools/nuclei.tool.md" },
-    { "GitHub" = "tools/github.tool.md" },
-    { "Spectral" = "api/spectral.tool.md" },
-  ]},
-  { "Terraform" = "devsecops/terraform.tool.md" },
-
-  { "Awesome" = [
-    { "Sword & Sorcery" = "awesome/sword-and-sorcery.md" },
-    { "Bestiary" = [
-      "awesome/bestiary/index.md",
-      { "Classical Mythology" = "awesome/bestiary/classical.bestiary.md" },
-      { "Norse & Celtic" = "awesome/bestiary/norse-celtic.bestiary.md" },
-      { "Spain & Iberian" = "awesome/bestiary/espana.bestiary.md" },
-      { "Latin America" = "awesome/bestiary/latinoamerica.bestiary.md" },
-      { "Yokai (Japan)" = "awesome/bestiary/yokai.bestiary.md" },
-      { "Gothic Horror" = "awesome/bestiary/gothic.bestiary.md" },
-      { "Lovecraftian" = "awesome/bestiary/lovecraftian.bestiary.md" },
-      { "Sci-Fi & Modern" = "awesome/bestiary/scifi-modern.bestiary.md" },
-      { "Horror Cinema" = "awesome/bestiary/cinema.bestiary.md" },
-      { "Anime & Manga" = "awesome/bestiary/anime.bestiary.md" },
-      { "Dungeons & Dragons" = "awesome/bestiary/dnd.bestiary.md" },
-      { "Pokemon" = "awesome/bestiary/pokemon.bestiary.md" },
-      { "Digimon" = "awesome/bestiary/digimon.bestiary.md" },
-      { "Magic: The Gathering (Black)" = "awesome/bestiary/mtg-black.bestiary.md" },
-      { "Warhammer Fantasy" = "awesome/bestiary/warhammer-fantasy.bestiary.md" },
-      { "Warhammer 40K" = "awesome/bestiary/warhammer-40k.bestiary.md" },
-    ]},
-  ]},
+  { "Home" = "index.md" },
 ]
 
-extra_css = [
-  "resources/css/images.css",
-  "resources/css/snape.css",
-]
+extra_css = ["resources/css/images.css"]
 
-[validation]
+# Build-time link checking. Strict mode (--strict) turns these warnings into
+# failures, so a renamed page cannot silently ship a broken link.
+[project.validation]
 invalid_links = true
 invalid_link_anchors = true
 
-[theme]
+[project.theme]
 variant = "modern"
-custom_dir = "overrides"
-font = false
 logo = "resources/img/logo.png"
 favicon = "resources/img/favicon.png"
 language = "en"
 features = [
-  "navigation.sections",
-  "navigation.expand",
-  "navigation.breadcrumbs",
+  "announce.dismiss",
+  "content.action.copy",
+  "content.action.edit",
+  "content.action.view",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "header.autohide",
+  "navigation.footer",
+  "navigation.indexes",
   "navigation.instant",
   "navigation.instant.prefetch",
   "navigation.instant.progress",
-  "navigation.tracking",
-  "navigation.top",
-  "navigation.indexes",
-  "navigation.footer",
   "navigation.path",
-  "search.suggest",
-  "search.highlight",
-  "content.tabs.link",
-  "content.code.copy",
-  "content.code.select",
-  "content.code.annotate",
-  "content.tooltips",
   "navigation.prune",
-  "content.footnote.tooltips",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
   "toc.follow",
-  "header.autohide",
-  "announce.dismiss",
 ]
 
-[[theme.palette]]
+[[project.theme.palette]]
 media = "(prefers-color-scheme)"
-[theme.palette.toggle]
+[project.theme.palette.toggle]
 icon = "lucide/sun-moon"
 name = "Switch to system preference"
 
-[[theme.palette]]
+[[project.theme.palette]]
 media = "(prefers-color-scheme: light)"
 scheme = "default"
 primary = "blue-grey"
 accent = "green"
-[theme.palette.toggle]
+[project.theme.palette.toggle]
 icon = "lucide/sun"
 name = "Switch to dark mode"
 
-[[theme.palette]]
+[[project.theme.palette]]
 media = "(prefers-color-scheme: dark)"
 scheme = "slate"
 primary = "green"
 accent = "light-green"
-[theme.palette.toggle]
+[project.theme.palette.toggle]
 icon = "lucide/moon"
 name = "Switch to light mode"
 
-[theme.icon]
+[project.theme.icon]
 repo = "simple/github"
 
-[theme.icon.admonition]
+[project.theme.icon.admonition]
 note = "lucide/info"
 abstract = "lucide/list-check"
 info = "lucide/info"
@@ -128,67 +103,82 @@ bug = "lucide/bug"
 example = "lucide/flask-conical"
 quote = "lucide/text-quote"
 
-[[extra.social]]
+[[project.extra.social]]
 name = "GitHub"
 icon = "simple/github"
 link = "https://github.com/cosckoya"
 
-[[extra.social]]
+[[project.extra.social]]
 name = "GitLab"
 icon = "simple/gitlab"
 link = "https://gitlab.com/cosckoya"
 
-[[extra.social]]
+[[project.extra.social]]
 name = "X"
 icon = "simple/x"
 link = "https://twitter.com/cosckoya"
 
-[[extra.social]]
+[[project.extra.social]]
 name = "dev.to"
 icon = "simple/devdotto"
 link = "https://dev.to/cosckoya"
 
-[[extra.social]]
+[[project.extra.social]]
 name = "LinkedIn"
 icon = "material/linkedin"
 link = "https://www.linkedin.com/in/javier-coscolla-cabrera-95948224"
 
-[[extra.social]]
+[[project.extra.social]]
 name = "Docker Hub"
 icon = "simple/docker"
 link = "https://hub.docker.com/u/cosckoya"
 
-# --- Markdown Extensions ---
+# --- Markdown ---
 
-[markdown_extensions]
-toc = { permalink = true }
+[project.markdown_extensions]
+abbr = {}
 admonition = {}
-"attr_list" = {}
-"md_in_html" = {}
-"def_list" = {}
-"abbr" = {}
-"footnotes" = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
 
-[markdown_extensions.pymdownx]
-details = {}
-superfences = { custom_fences = [
-  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
-]}
-tabbed = { alternate_style = true }
-highlight = { use_pygments = true, anchor_linenums = true, line_spans = "__span" }
-inlinehilite = {}
-snippets = {}
-magiclink = {}
-mark = {}
-caret = {}
-tilde = {}
-keys = {}
-tasklist = { custom_checkbox = true }
+# --- Plugins ---
+# Search is built in and on by default: no third-party index, works offline.
 
-[markdown_extensions.pymdownx.emoji]
-emoji_index = "zensical.extensions.emoji.twemoji"
-emoji_generator = "zensical.extensions.emoji.to_svg"
+# Generate <meta name="description"> from the page's first paragraph when the
+# frontmatter does not set one, and warn when it is missing or too long.
+[project.plugins.meta-descriptions]
+enable_checks = true
+fallback_if_short = true
+trim = true
 
-[plugins]
-glightbox = {}
-macros = {}
+# llms.txt + Markdown copies of the pages, paired with the "Copy as Markdown"
+# button (content.action.copy in the theme features above).
+[project.plugins.llmstxt]
+markdown_description = "Personal knowledge base by cosckoya: cloud-native architecture, DevSecOps, platform engineering and curated references."
+sections = { "Pages" = ["index.md"] }
+
+[project.plugins.glightbox]
