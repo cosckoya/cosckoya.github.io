@@ -1,0 +1,81 @@
+/* ---------------------------------------------------------------------------
+   Home page: hero, section rhythm and card polish.
+   Palette-agnostic — every colour comes from the theme's custom properties,
+   so light/dark and any future palette change work without edits here.
+   --------------------------------------------------------------------------- */
+
+.md-typeset .home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 2.2rem;
+  align-items: center;
+  margin: 0 0 2.4rem;
+  padding: 1.8rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.8rem;
+  background:
+    radial-gradient(
+      120% 160% at 0% 0%,
+      color-mix(in srgb, var(--md-accent-fg-color) 14%, transparent) 0%,
+      transparent 60%
+    ),
+    var(--md-code-bg-color);
+}
+
+.md-typeset .home-hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.md-typeset .home-hero__tagline {
+  margin: 0 0 1.4rem;
+  font-size: 1.02rem;
+  line-height: 1.5;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .home-hero .md-button {
+  margin: 0 0.5rem 0.4rem 0;
+}
+
+.md-typeset .home-hero__image {
+  width: 100%;
+  border-radius: 0.6rem;
+  box-shadow: 0 12px 32px color-mix(in srgb, var(--md-default-fg-color) 22%, transparent);
+}
+
+/* Two-column card grids get a tighter rhythm than the theme default. */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li {
+  transition:
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .grid.cards > ul > li > p:last-child > a,
+.md-typeset .grid.cards > ol > li > p:last-child > a {
+  font-weight: 600;
+}
+
+/* Section headings on the home page carry a little more air. */
+.md-typeset .home-section {
+  margin-top: 2.6rem;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .home-hero {
+    grid-template-columns: 1fr;
+    padding: 1.2rem;
+  }
+
+  .md-typeset .home-hero__image {
+    order: -1;
+  }
+}

@@ -19,6 +19,7 @@ dev_addr = "127.0.0.1:8000"
 # Explicit nav: every page is listed once, in the order it should be read.
 # Add a page by adding its path here — the build fails on dead targets.
 nav = [
+  { "Home" = "index.md" },
   { "Toolbox" = [
     "tools/index.md",
     { "mise" = "tools/mise.tool.md" },
@@ -51,7 +52,7 @@ nav = [
   ]},
 ]
 
-extra_css = ["resources/css/images.css"]
+extra_css = ["resources/css/images.css", "resources/css/home.css"]
 
 # Build-time link checking. Strict mode (--strict) turns these warnings into
 # failures, so a renamed page cannot silently ship a broken link.
@@ -84,6 +85,8 @@ features = [
   "navigation.path",
   "navigation.prune",
   "navigation.sections",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
   "navigation.top",
   "navigation.tracking",
   "search.highlight",
