@@ -1,5 +1,5 @@
 # Single source of versions: CI installs this file and never pins inline.
 # Python 3.14, managed with uv locally (see Makefile).
 
-zensical==0.1.6
+zensical==0.1.7
 codespell==2.4.3
